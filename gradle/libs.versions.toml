@@ -1,0 +1,16 @@
+[versions]
+agp = "9.5.3"
+coroutines = "1.11.0"
+integrity = "1.7.0"
+json = "20261213"
+kotlin = "2.5.0"
+
+[libraries]
+coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+integrity = { module = "com.google.android.play:integrity", version.ref = "integrity" }
+json = { module = "org.json:json", version.ref = "json" }
+kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+
+[plugins]
+android-library = { id = "com.android.library", version.ref = "agp" }
